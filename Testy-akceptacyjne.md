@@ -51,7 +51,7 @@ Kliknięcie przycisku "Zarejestruj" ->
 **TEST:** Czy pojazd nie pojawił się na liście pojazdów?
 
 ## Przypadek użycia "Dodaj drogę"
-### 1. Poprawne dodanie drogi\
+### 1. Poprawne dodanie drogi
 1. Użytkownik klika przycisk "Dodaj sieć drogową"\
 2. Użytkownik wypełnia formularz dodania sieci drogowej.\
 3. Użytkownik klika zapisz.\
