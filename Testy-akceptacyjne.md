@@ -50,28 +50,28 @@ Kliknięcie przycisku "Zarejestruj" ->
 **TEST:** Czy system wyświetlił komunikat o nieznalezieniu takiego pojazdu?  
 **TEST:** Czy pojazd nie pojawił się na liście pojazdów?
 
-#Przypadek użycia "Dodaj drogę"
-## 1. Poprawne dodanie drogi
-1. Użytkownik klika przycisk "Dodaj sieć drogową" /
-2. Użytkownik wypełnia formularz dodania sieci drogowej.
-3. Użytkownik klika zapisz.
-Rezultat oczekiwany: 
-System zapisuje nową sieć drogową i zostaje wyświetlony komunikat z treścią "Sieć drogowa została zapisana"
+#Przypadek użycia "Dodaj drogę"\
+## 1. Poprawne dodanie drogi\
+1. Użytkownik klika przycisk "Dodaj sieć drogową"\
+2. Użytkownik wypełnia formularz dodania sieci drogowej.\
+3. Użytkownik klika zapisz.\
+Rezultat oczekiwany:\
+System zapisuje nową sieć drogową i zostaje wyświetlony komunikat z treścią "Sieć drogowa została zapisana"\
 
-## 2. Dodanie drogi - niespełnienie walidacji
-1. Użytkownik klika przycisk "Dodaj sieć drogową" /
-2. Użytkownik wypełnia formularz dodania sieci drogowej, w której łamie conajmniej jeden warunek walidacji (np. brak conajmniej 2 węzłów)
-3. Użytkownik klika zapisz.
-Rezultat oczekiwany: 
-System wyświetla komunikat z treścią "Błędnie wypełniony formularz".
+## 2. Dodanie drogi - niespełnienie walidacji\
+1. Użytkownik klika przycisk "Dodaj sieć drogową"\
+2. Użytkownik wypełnia formularz dodania sieci drogowej, w której łamie conajmniej jeden warunek walidacji (np. brak conajmniej 2 węzłów)\
+3. Użytkownik klika zapisz.\
+Rezultat oczekiwany:\
+System wyświetla komunikat z treścią "Błędnie wypełniony formularz".\
 
 #Przypadek użycia "Wyświetl sieć drogową"
 ## 1. Wyświetlenie istniejącej sieci drogowej
 1. Użytkownik klika przycisk "Sieci drogowe"\
 Rezultat oczekiwany:\
-Użytkownik widzi mapę z siecią drogową.
+Użytkownik widzi mapę z siecią drogową.\
 
 ## 2. Próba wyświetlenia sieci drogowej, która nie jest dodana.
-1. Użytkownik klika przycisk "Sieci drogowe"
-Rezultat oczekiwany: 
+1. Użytkownik klika przycisk "Sieci drogowe"\
+Rezultat oczekiwany:\
 System wyświetla komunikat "Brak dostępnych sieci drogowych"
