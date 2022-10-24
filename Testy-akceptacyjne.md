@@ -2,12 +2,12 @@
 
 ## Przypadek użycia "Edytuj drogę":
 ### 1. Edycja informacji drogi  
-	Wejście w zakładkę "Sieć drogowa" ->  
-	Kliknięcie przycisku "Edytuj" przy sieci drogowej ->  
-	Zmienienie informacji o drodze ->  
-	Kliknięcie przycisku "Zapisz" ->  
-	Wejście w informacje o zmienionej drodze ->  
-	**TEST:** Czy widoczne informacje są zaktualizowane?  
+Wejście w zakładkę "Sieć drogowa" ->  
+Kliknięcie przycisku "Edytuj" przy sieci drogowej ->  
+Zmienienie informacji o drodze ->  
+Kliknięcie przycisku "Zapisz" ->  
+Wejście w informacje o zmienionej drodze ->  
+**TEST:** Czy widoczne informacje są zaktualizowane?  
 
 ### 2. Dodanie węzła do drogi  
 	Wejście w zakładkę "Sieć drogowa" ->  
