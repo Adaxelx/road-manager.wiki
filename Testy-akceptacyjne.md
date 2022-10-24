@@ -21,8 +21,7 @@
 	Wejście w informacje o zmienionej drodze ->  
 	TEST: Czy na mapie z drogą widoczny jest nowy węzeł?  
 
-(na później)  
-3. Dodanie odcinka płatnego do drogi  
+3. Dodanie odcinka płatnego do drogi (na później)  
 	Wejście w zakładkę "Sieć drogowa" ->  
 	Kliknięcie przycisku "Edytuj" przy sieci drogowej ->  
 	Kliknięcie przycisku "Dodaj węzły lub odcinki płatne" ->  
