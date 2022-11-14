@@ -67,11 +67,7 @@ System wyświetla komunikat z treścią "Błędnie wypełniony formularz".
 
 ## Przypadek użycia "Wyświetl sieć drogową"
 ### 1. Wyświetlenie istniejącej sieci drogowej
-1. Użytkownik klika przycisk "Sieci drogowe"\
+1. Użytkownik klika przycisk "Sieć drogowa"\
+2. Użytkownik klika przycisk "Edytuj" przy jednej z dróg\
 Rezultat oczekiwany:\
 Użytkownik widzi mapę z siecią drogową.
-
-### 2. Próba wyświetlenia sieci drogowej, która nie jest dodana.
-1. Użytkownik klika przycisk "Sieci drogowe"\
-Rezultat oczekiwany:\
-System wyświetla komunikat "Brak dostępnych sieci drogowych"
