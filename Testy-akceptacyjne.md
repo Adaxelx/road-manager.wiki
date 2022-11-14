@@ -36,19 +36,11 @@ Wejście w informacje o zmienionej drodze ->
 
 ## Przypadek użycia "Zarejestruj pojazd w systemie":
 ### 1. Rejestracja prawdziwego pojazdu w systemie  
-Wejście w zakładkę "Pojazdy" ->  
-Kliknięcie przycisku "Zarejestruj pojazd w systemie" ->  
+Wejście w zakładkę "Rejestr pojazdów" ->  
 Podanie informacji prawdziwego pojazdu ->  
-Kliknięcie przycisku "Zarejestruj" ->  
-**TEST:** Czy pojazd pojawił się na liście pojazdów?  
-	
-### 2. Rejestracja nieprawdziwego pojazdu w systemie  
-Wejście w zakładkę "Pojazdy" ->  
-Kliknięcie przycisku "Zarejestruj pojazd w systemie" ->  
-Podanie informacji pojazdu z nieistniejącą rejestracją ->  
-Kliknięcie przycisku "Zarejestruj" ->  
-**TEST:** Czy system wyświetlił komunikat o nieznalezieniu takiego pojazdu?  
-**TEST:** Czy pojazd nie pojawił się na liście pojazdów?
+Kliknięcie przycisku "Zarejestruj pojazd" ->  
+**TEST:** Czy pojawiła się informacja, że zapis się udał?
+
 
 ## Przypadek użycia "Dodaj drogę"
 ### 1. Poprawne dodanie drogi
