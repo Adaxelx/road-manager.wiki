@@ -55,7 +55,7 @@ System zapisuje nową sieć drogową i zostaje wyświetlony komunikat z treści
 2. Użytkownik wypełnia formularz dodania sieci drogowej, w której łamie co najmniej jeden warunek walidacji (np. brak co najmniej 2 węzłów)
 3. Użytkownik klika zapisz.\
 Rezultat oczekiwany:\
-System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły walidacji
+System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły walidacji oraz wyświetla komunikat "Błędnie wypełniony formularz".
 
 ## Przypadek użycia "Wyświetl sieć drogową"
 ### 1. Wyświetlenie istniejącej sieci drogowej
