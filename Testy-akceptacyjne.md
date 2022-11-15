@@ -59,7 +59,7 @@ System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły
 
 ## Przypadek użycia "Wyświetl sieć drogową"
 ### 1. Wyświetlenie istniejącej sieci drogowej
-1. Użytkownik klika przycisk "Sieć drogowa"\
+1. Użytkownik klika przycisk "Sieć drogowa"
 2. Użytkownik klika przycisk "Edytuj" przy jednej z dróg\
 Rezultat oczekiwany:\
 Użytkownik widzi mapę z wybraną drogą.
