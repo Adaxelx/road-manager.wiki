@@ -64,3 +64,33 @@ System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły
 Rezultat oczekiwany:\
 Użytkownik widzi mapę z wybraną drogą.
 
+# Iteracja #2
+
+## Przypadek użycia "Zobacz listę taryfikatorów":
+
+### Poprawne wyświetlenie listy taryfikatorów
+1. Administrator bazy danych klika przycisk "Taryfikator"
+Rezultat oczekiwany:
+System wyświetla <listę taryfikatorów>
+
+## Przypadek użycia "Stwórz taryfikator":
+
+### Prawidłowe dodanie taryfikatora
+1. Invoke "Zobacz listę taryfikatorów"
+2. Administrator bazy danych klika "Dodaj"
+3. System wyświetla nowy pusty wiersz
+4. Administrator bazy danych wprowadza <Dane taryfikatora>
+5. System weryfikuje dane taryfikatora.
+6. System zapisuje dane taryfikatora.
+Rezultat oczekiwany:
+System wyświetla na listę taryfikatorów wraz z nowymi <danymi taryfikatora>.
+
+### Nieprawidłowe dodanie taryfikatora - błąd walidacji
+1. Invoke "Zobacz listę taryfikatorów"
+2. Administrator bazy danych klika "Dodaj"
+3. System wyświetla nowy pusty wiersz
+4. Administrator bazy danych wprowadza <nieprawidłowe dane taryfikatora>
+5. System weryfikuje dane taryfikatora.
+6. System wyświetla komunikat o błędzie.
+Rezultat oczekiwany:
+System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o błędzie.
