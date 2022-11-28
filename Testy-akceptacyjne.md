@@ -79,8 +79,7 @@ Użytkownik widzi mapę z wybraną drogą.
 Rezultat oczekiwany:
 System wyświetla na listę taryfikatorów wraz z nowymi <danymi taryfikatora>.
 
-#### Dane testowe:
-<Dane taryfikatora> oraz <taryfy>
+#### Dane testowe:\
 {
   "name": "Taryfikator1",
   "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'},{pricePerKilometer: 3.3,"vehicleType": 'Motocykl'}]
@@ -95,8 +94,7 @@ System wyświetla na listę taryfikatorów wraz z nowymi <danymi taryfikatora>.
 Rezultat oczekiwany:
 System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o błędzie.
 
-#### Dane testowe:
-<Dane taryfikatora> oraz <taryfy>
+#### Dane testowe:\
 {
   "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'}]
 }
@@ -106,8 +104,7 @@ System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o
 Rezultat oczekiwany:\
 System wyświetla <listę taryfikatorów> z <taryfami>
 
-#### Dane testowe:
-<listę taryfikatorów> z <taryfami>:
+#### Dane testowe:\
 {
   "name": "Taryfikator1",
   "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'},{pricePerKilometer: 3.3,"vehicleType": 'Motocykl'}]
