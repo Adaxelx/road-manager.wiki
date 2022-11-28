@@ -73,42 +73,49 @@ Użytkownik widzi mapę z wybraną drogą.
 ### Prawidłowe dodanie taryfikatora
 1. Invoke "Zobacz listę taryfikatorów"
 2. Administrator bazy danych klika "Dodaj"
-3. Administrator bazy danych wprowadza <Dane taryfikatora> oraz <taryfy> należące do taryfikatora.
-4. System weryfikuje <dane taryfikatora> i <taryfy>.
-5. System zapisuje <dane taryfikatora>.
+3. Administrator bazy danych wprowadza dane taryfikatora oraz taryfy należące do taryfikatora.
+4. System weryfikuje dane taryfikatora i taryfy.
+5. System zapisuje dane taryfikatora.
 Rezultat oczekiwany:
-System wyświetla na listę taryfikatorów wraz z nowymi <danymi taryfikatora>.
+System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
 
-#### Dane testowe:\
-{\
-  "name": "Taryfikator1",\
-  "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'},{pricePerKilometer: 3.3,"vehicleType": 'Motocykl'}]\
+#### Dane testowe:
+```json
+{
+  "name": "Taryfikator1",
+  "vehicleToll": [{"pricePerKilometer": 12.3,"vehicleType": "Samochód osobowy"},{"pricePerKilometer": 3.3,"vehicleType": "Motocykl"}]
 }
+```
 
 ### Nieprawidłowe dodanie taryfikatora - błąd walidacji
 1. Invoke "Zobacz listę taryfikatorów"
 2. Administrator bazy danych klika "Dodaj"
-3. Administrator bazy danych wprowadza niepoprawne <Dane taryfikatora> oraz <taryfy> należące do taryfikatora.
+3. Administrator bazy danych wprowadza niepoprawne dane taryfikatora oraz taryfy należące do taryfikatora.
 4. System weryfikuje dane taryfikatora.
 5. System wyświetla komunikat o błędzie.
 Rezultat oczekiwany:
 System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o błędzie.
 
 #### Dane testowe:
-{\
-  "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'}]\
+```json
+{
+  "vehicleToll": [{"pricePerKilometer": 12.3,"vehicleType": "Samochód osobowy"}]
 }
+```
 
 ### Poprawne wyświetlenie listy taryfikatorów
 1. Administrator bazy danych klika przycisk "Taryfikator"\
 Rezultat oczekiwany:\
-System wyświetla <listę taryfikatorów> z <taryfami>
+System wyświetla listę taryfikatorów z taryfami
 
 #### Dane testowe:
-{\
-  "name": "Taryfikator1",\
-  "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'},{pricePerKilometer: 3.3,"vehicleType": 'Motocykl'}]\
-}
+```json
+[{
+  "name": "Taryfikator1",
+  "vehicleToll": [{"pricePerKilometer": 12.3,"vehicleType": "Samochód osobowy"},{"pricePerKilometer": 3.3,"vehicleType": "Motocykl"}]
+}]
+```
+
 
 ## Przypadek użycia "Wyświetl listę opłat" i "Zarejestruj przejazd pojazdu":
 1. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez pierwsze skrzyżowanie odcinka drogi A
