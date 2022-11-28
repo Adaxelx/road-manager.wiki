@@ -69,8 +69,8 @@ Użytkownik widzi mapę z wybraną drogą.
 ## Przypadek użycia "Zobacz listę taryfikatorów":
 
 ### Poprawne wyświetlenie listy taryfikatorów
-1. Administrator bazy danych klika przycisk "Taryfikator"
-Rezultat oczekiwany:
+1. Administrator bazy danych klika przycisk "Taryfikator"\
+Rezultat oczekiwany:\
 System wyświetla <listę taryfikatorów>
 
 ## Przypadek użycia "Stwórz taryfikator":
