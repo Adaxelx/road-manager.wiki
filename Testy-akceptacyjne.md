@@ -92,3 +92,14 @@ System wyświetla na listę taryfikatorów wraz z nowymi <danymi taryfikatora>.
 5. System wyświetla komunikat o błędzie.
 Rezultat oczekiwany:
 System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o błędzie.
+
+## Przypadek użycia "Wyświetl listę opłat" i "Zarejestruj przejazd pojazdu":
+1. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez pierwsze skrzyżowanie drogi A
+2. System zapisuje informacje o przejeździe
+3. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez drugie skrzyżowanie drogi A
+4. System zapisuje informacje o przejeździe
+5. System dodaje płatność dla danego przejazdu
+6. Użytkownik wchodzi w zakładkę "Lista opłat"
+7. System wyświetla okno listy opłat
+Rezultat oczekiwany:\
+Opłata dla dodanego przejazdu jest widoczna na liście opłat
