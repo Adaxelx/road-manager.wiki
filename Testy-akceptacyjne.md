@@ -68,11 +68,6 @@ Użytkownik widzi mapę z wybraną drogą.
 
 ## Przypadek użycia "Zobacz listę taryfikatorów":
 
-### Poprawne wyświetlenie listy taryfikatorów
-1. Administrator bazy danych klika przycisk "Taryfikator"\
-Rezultat oczekiwany:\
-System wyświetla <listę taryfikatorów> z <taryfami>
-
 ## Przypadek użycia "Stwórz taryfikator":
 
 ### Prawidłowe dodanie taryfikatora
@@ -84,6 +79,13 @@ System wyświetla <listę taryfikatorów> z <taryfami>
 Rezultat oczekiwany:
 System wyświetla na listę taryfikatorów wraz z nowymi <danymi taryfikatora>.
 
+#### Dane testowe:
+<Dane taryfikatora> oraz <taryfy>
+{
+  "name": "Taryfikator1",
+  "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'},{pricePerKilometer: 3.3,"vehicleType": 'Motocykl'}]
+}
+
 ### Nieprawidłowe dodanie taryfikatora - błąd walidacji
 1. Invoke "Zobacz listę taryfikatorów"
 2. Administrator bazy danych klika "Dodaj"
@@ -92,6 +94,25 @@ System wyświetla na listę taryfikatorów wraz z nowymi <danymi taryfikatora>.
 5. System wyświetla komunikat o błędzie.
 Rezultat oczekiwany:
 System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o błędzie.
+
+#### Dane testowe:
+<Dane taryfikatora> oraz <taryfy>
+{
+  "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'}]
+}
+
+### Poprawne wyświetlenie listy taryfikatorów
+1. Administrator bazy danych klika przycisk "Taryfikator"\
+Rezultat oczekiwany:\
+System wyświetla <listę taryfikatorów> z <taryfami>
+
+#### Dane testowe:
+<listę taryfikatorów> z <taryfami>:
+{
+  "name": "Taryfikator1",
+  "vehicleToll": [{pricePerKilometer: 12.3,"vehicleType": 'Samochód osobowy'},{pricePerKilometer: 3.3,"vehicleType": 'Motocykl'}]
+}
+
 
 ## Przypadek użycia "Wyświetl listę opłat" i "Zarejestruj przejazd pojazdu":
 1. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez pierwsze skrzyżowanie odcinka drogi A
