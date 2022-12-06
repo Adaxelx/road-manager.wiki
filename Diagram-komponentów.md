@@ -1,1 +1,1 @@
-![Component Model](https://user-images.githubusercontent.com/39669490/200549495-6e3a6b06-ff3a-48c1-b5fd-3c8a3f2bc94d.jpg)
+![Zrzut ekranu 2022-12-6 o 12 03 04](https://user-images.githubusercontent.com/48855027/205894637-8628b551-dc06-44a3-890d-0b0bca6687c9.png)
