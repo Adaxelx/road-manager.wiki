@@ -14,8 +14,8 @@ Przypadek użycia: Dodaj drogę
 
 Przypadek użycia: Stwórz Taryfikator:
 
-![Zrzut ekranu 2022-11-29 o 12 10 58](https://user-images.githubusercontent.com/48855027/204514273-2e1bb247-9bc9-4eef-be14-81a31b074cdc.png)
+![Zrzut ekranu 2022-12-6 o 12 05 04](https://user-images.githubusercontent.com/48855027/205895052-6bbce83d-750f-4bd2-9d7c-647697bd2e72.png)
 
 Przypadek użycia: Zobacz listę taryfikatorów:
 
-![Zrzut ekranu 2022-11-29 o 12 11 55](https://user-images.githubusercontent.com/48855027/204514445-0b16dde8-c5dc-4cfa-91cb-da858ea39ebd.png)
+![Zrzut ekranu 2022-12-6 o 12 05 36](https://user-images.githubusercontent.com/48855027/205895148-a46c3dfd-0a5a-46fe-bbbc-94ee344c76a9.png)
