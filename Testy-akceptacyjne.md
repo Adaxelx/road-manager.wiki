@@ -68,6 +68,16 @@ Użytkownik widzi mapę z wybraną drogą.
 
 ## Przypadek użycia "Zobacz listę taryfikatorów":
 
+### Poprawne wyświetlenie listy taryfikatorów (pustej)
+1. Administrator bazy danych klika przycisk "Taryfikator"\
+Rezultat oczekiwany:\
+System wyświetla pustą listę taryfikatorów.
+
+#### Dane testowe:
+```json
+[]
+```
+
 ## Przypadek użycia "Stwórz taryfikator":
 
 ### Prawidłowe dodanie taryfikatora
@@ -103,6 +113,8 @@ System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o
 }
 ```
 
+## Przypadek użycia "Zobacz listę taryfikatorów": (cd. po dodaniu)
+
 ### Poprawne wyświetlenie listy taryfikatorów
 1. Administrator bazy danych klika przycisk "Taryfikator"\
 Rezultat oczekiwany:\
@@ -115,7 +127,6 @@ System wyświetla listę taryfikatorów z taryfami
   "vehicleToll": [{"pricePerKilometer": 12.3,"vehicleType": "Samochód osobowy"},{"pricePerKilometer": 3.3,"vehicleType": "Motocykl"}]
 }]
 ```
-
 
 ## Przypadek użycia "Wyświetl listę opłat" i "Zarejestruj przejazd pojazdu":
 1. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez pierwsze skrzyżowanie odcinka drogi A
