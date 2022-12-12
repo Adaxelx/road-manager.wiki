@@ -137,6 +137,6 @@ System wyświetla listę taryfikatorów z taryfami
 6. System zapisuje informacje o przejeździe
 7. System dodaje płatność dla danego przejazdu
 8. Użytkownik wchodzi w zakładkę "Opłaty"
-9. System wyświetla okno listy opłat
+9. System wyświetla okno listy opłat  
 Rezultat oczekiwany:  
 Opłata dla przejazdu przez odcinek drogi A na początku nie była, a na końcu była widoczna na liście opłat
