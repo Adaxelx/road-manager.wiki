@@ -129,12 +129,14 @@ System wyświetla listę taryfikatorów z taryfami
 ```
 
 ## Przypadek użycia "Wyświetl listę opłat" i "Zarejestruj przejazd pojazdu":
-1. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez pierwsze skrzyżowanie odcinka drogi A
-2. System zapisuje informacje o przejeździe
-3. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez drugie skrzyżowanie odcinka drogi A
+1. Użytkownik wchodzi w zakładkę "Opłaty"
+2. System wyświetla okno listy opłat
+3. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez pierwsze skrzyżowanie odcinka drogi A
 4. System zapisuje informacje o przejeździe
-5. System dodaje płatność dla danego przejazdu
-6. Użytkownik wchodzi w zakładkę "Lista opłat"
-7. System wyświetla okno listy opłat
+5. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "WWA4444" przez drugie skrzyżowanie odcinka drogi A
+6. System zapisuje informacje o przejeździe
+7. System dodaje płatność dla danego przejazdu
+8. Użytkownik wchodzi w zakładkę "Opłaty"
+9. System wyświetla okno listy opłat
 Rezultat oczekiwany:  
-Opłata dla przejazdu przez odcinek drogi A jest widoczna na liście opłat
+Opłata dla przejazdu przez odcinek drogi A na początku nie była, a na końcu była widoczna na liście opłat
