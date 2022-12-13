@@ -94,7 +94,7 @@ System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
 {
   "name": "Taryfikator1",
   "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
-  "roadSegments":[]
+  "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
 }
 ```
 
@@ -126,7 +126,7 @@ System wyświetla listę taryfikatorów z taryfami
 [{
   "name": "Taryfikator1",
   "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
-  "roadSegments":[]
+  "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
 }]
 ```
 
