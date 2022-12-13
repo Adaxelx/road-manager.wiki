@@ -93,7 +93,8 @@ System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
 ```json
 {
   "name": "Taryfikator1",
-  "vehicleToll": [{"pricePerKilometer": 12.3,"vehicleType": "Samochód osobowy"},{"pricePerKilometer": 3.3,"vehicleType": "Motocykl"}]
+  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "roadSegments":[]
 }
 ```
 
@@ -124,7 +125,8 @@ System wyświetla listę taryfikatorów z taryfami
 ```json
 [{
   "name": "Taryfikator1",
-  "vehicleToll": [{"pricePerKilometer": 12.3,"vehicleType": "Samochód osobowy"},{"pricePerKilometer": 3.3,"vehicleType": "Motocykl"}]
+  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "roadSegments":[]
 }]
 ```
 
