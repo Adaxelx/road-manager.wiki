@@ -1,1 +1,1 @@
-![db-diagram](https://user-images.githubusercontent.com/39669490/205719241-82c72a9a-8101-45eb-8ded-243c2b1f7393.PNG)
+<img width="678" alt="DB" src="https://user-images.githubusercontent.com/39669490/208381668-b78ca5d8-d4f5-48f0-9492-84ae97fced9e.png">
