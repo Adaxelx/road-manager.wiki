@@ -1,1 +1,1 @@
-![Zrzut ekranu 2022-12-6 o 12 03 04](https://user-images.githubusercontent.com/48855027/205894637-8628b551-dc06-44a3-890d-0b0bca6687c9.png)
+<img width="877" alt="Zrzut ekranu 2022-12-19 o 19 01 22" src="https://user-images.githubusercontent.com/48855027/208620239-d1ebf53b-aa8f-453d-96c7-c2d4495110f2.png">
