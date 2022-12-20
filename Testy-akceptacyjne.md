@@ -145,6 +145,72 @@ Opłata dla przejazdu przez odcinek drogi A na początku nie była, a na końcu 
 
 # Iteracja #3
 
+## Przypadek użycia "Edytuj taryfikator":
+
+### Prawidłowa edycja tarfyikatora
+1. Invoke "Stwórz taryfikator" (dane testowe 1)
+2. Administrator bazy danych klika "Edytuj"
+3. Administrator bazy danych wprowadza nowe dane taryfikatora oraz taryfy należące do taryfikatora (dane testowe 2).
+4. System weryfikuje dane taryfikatora i taryfy.
+5. System zapisuje dane taryfikatora.
+Rezultat oczekiwany:
+System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
+
+#### Dane testowe:
+
+##### 1.
+
+```json
+{
+  "name": "Taryfikator1",
+  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
+}
+```
+
+##### 2.
+
+```json
+{
+  "name": "Taryfikator2",
+  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
+}
+```
+
+### Nieprawidłowa edycja tarfyikatora - brak nazwy
+1. Invoke "Stwórz taryfikator" (dane testowe 1)
+2. Administrator bazy danych klika "Edytuj"
+3. Administrator bazy danych wprowadza nowe dane taryfikatora oraz taryfy należące do taryfikatora, usuwając nazwę tarfyikatora (dane testowe 2).
+4. System weryfikuje dane taryfikatora i taryfy.
+5. System zapisuje dane taryfikatora.
+Rezultat oczekiwany:
+System wyświetla komunikat o błędzie.
+
+#### Dane testowe:
+
+##### 1.
+
+```json
+{
+  "name": "Taryfikator2",
+  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
+}
+```
+
+##### 2.
+
+```json
+{
+  "name": "",
+  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
+}
+```
+
+
+
 ## Przypadek użycia - Wykupienie abonamentu:
 ### Pomyślne wykupienie abonamentu
 1. Kliknięcie w zakładkę "Abonamenty".
