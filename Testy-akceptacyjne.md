@@ -142,3 +142,34 @@ System wyświetla listę taryfikatorów z taryfami
 9. System wyświetla okno listy opłat  
 Rezultat oczekiwany:  
 Opłata dla przejazdu przez odcinek drogi A na początku nie była, a na końcu była widoczna na liście opłat
+
+# Iteracja #3
+
+## Przypadek użycia - Wykupienie abonamentu:
+### Pomyślne wykupienie abonamentu
+1. Kliknięcie w zakładkę "Abonamenty".
+2. Kliknięcie przycisku "Wykup abonament".
+3. Wybranie typu abonamentu "Abonament roczny"
+4. Kliknięcie przycisku "Zatwierdź i zapłać".
+5. Przejście przez proces płatności.
+6. Kliknięcie w Przycisk menu głównego.
+7. Kliknięcie w zakładkę "Abonamenty".
+Rezultat oczekiwany: W zakładce "Abonamenty" na liście abonamentów pojawił się po 7. kroku jeden abonament zgodny z wybranym typem abonamentu w porównaniu do stanu listy z 1. kroku.
+
+### Niepomyślne wykupienie abonamentu (brak opłacenia)## Pomyślne wykupienie abonamentu
+1. Kliknięcie w zakładkę "Abonamenty".
+2. Kliknięcie przycisku "Wykup abonament".
+3. Wybranie typu abonamentu "Abonament roczny"
+4. Kliknięcie przycisku "Zatwierdź i zapłać".
+5. Powrót do strony głównej bez przejścia przez proces płatności.
+6. Kliknięcie w zakładkę "Abonamenty".
+Rezultat oczekiwany: W zakładce "Abonamenty" na liście abonamentów po 6. kroku nie pojawił się żaden abonament w porównaniu do stanu listy z 1. kroku.
+
+### Niepomyślne wykupienie abonamentu (brak wybranego typu abonamentu)
+1. Kliknięcie w zakładkę "Abonamenty".
+2. Kliknięcie przycisku "Wykup abonament".
+3. Kliknięcie przycisku "Zatwierdź i zapłać".
+Rezultat oczekiwany: System nie pozwolił przejść do płatności i wyświetlił komunikat z prośbą o uzupełnienie danych.
+
+
+
