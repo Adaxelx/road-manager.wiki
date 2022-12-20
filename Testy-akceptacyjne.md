@@ -209,7 +209,68 @@ System wyświetla komunikat o błędzie.
 }
 ```
 
+## Przypadek użycia - Dokonaj opłaty
 
+### Poprawna płatność
+1. Invoke "Wyświetl listę opłat" (dane testowe 1.)
+2. Użytkownik klika opłatę, którą chce opłacić (np. id = 1)
+3. System wyświetla widok Szczegółów Zaległej Opłaty
+4. Użytkownik klika przycisk opłać.
+5. System przekierowuje do systemu płatności PayU.
+6. Użytkownik dokonuje płatności.
+7. System PayU informuje o dokonaniu płatności.
+8. System usuwa przejazd listy opłat.
+
+Rezultat oczekiwany:
+System wyświetla listę opłat (dane testowe 2.), pomniejszoną o zapłaconą opłatę.
+
+Dane testowe: 
+
+##### 1.
+```json
+[{
+  "id": 1,
+  "paid": false,
+  "price": 100
+},
+{
+  "id": 2,
+  "paid": false,
+  "price": 200
+}]
+```
+
+##### 2.
+```json
+[{
+  "id": 1,
+  "paid": false,
+  "price": 100
+}]
+```
+
+### Niepoprawna płatność
+1. Invoke "Wyświetl listę opłat" (dane testowe 1.)
+2. Użytkownik klika opłatę, którą chce opłacić (np. id = 1)
+3. System wyświetla widok Szczegółów Zaległej Opłaty
+4. Użytkownik klika przycisk opłać.
+5. System przekierowuje do systemu płatności PayU.
+6. Użytkownik dokonuje płatności.
+7. System PayU informuje o błędnym przeprowadzeniu płatności.
+
+Rezultat oczekiwany:
+System wyświetla widok Szczegółów Zaległej Opłaty, tak aby użytkownik mógł ponownie spróbować dokonać płatności.
+
+Dane testowe: 
+
+##### 1.
+```json
+[{
+  "id": 1,
+  "paid": false,
+  "price": 100
+}]
+```
 
 ## Przypadek użycia - Wykupienie abonamentu:
 ### Pomyślne wykupienie abonamentu
@@ -236,6 +297,7 @@ Rezultat oczekiwany: W zakładce "Abonamenty" na liście abonamentów po 6. krok
 2. Kliknięcie przycisku "Wykup abonament".
 3. Kliknięcie przycisku "Zatwierdź i zapłać".
 Rezultat oczekiwany: System nie pozwolił przejść do płatności i wyświetlił komunikat z prośbą o uzupełnienie danych.
+
 
 
 
