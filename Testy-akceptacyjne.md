@@ -28,25 +28,22 @@ System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły
 2. Kliknięcie przycisku "Edytuj" przy sieci drogowej
 3. Zmienienie kodu, nazwy i typu drogi
 4. Kliknięcie przycisku "Zapisz"
-5. Wejście w informacje o zmienionej drodze\
-6. Powrót do menu głównego
-7. Wejście w zakładkę "Sieć drogowa"
+5. Powrót do menu głównego
+6. Wejście w zakładkę "Sieć drogowa"
 Rezultat oczekiwany:\
 Na liście dróg kod, nazwa oraz typ zmienionej drogi są zaktualizowane.
 
 ### 2. Dodanie węzła do drogi  
 1. Wejście w zakładkę "Sieć drogowa"
 2. Kliknięcie przycisku "Edytuj" przy sieci drogowej
-3. Kliknięcie przycisku "Dodaj węzły lub odcinki płatne"
-4. Kliknięcie przycisku "Dodaj węzeł"
-5. Zaznaczenie punktu na mapie
-6. Podanie nazwy węzła
-7. Kliknięcie przycisku "OK"
-8. Kliknięcie przycisku "Zapisz"
-9. Wejście w informacje o zmienionej drodze\
+3. Kliknięcie przycisku "Dodaj skrzyżowanie"
+4. Przeciągnięcie punktu na mapie
+5. Kliknięcie przycisku "Zapisz"
+6. Powrót do menu głównego
+7. Wejście w zakładkę "Sieć drogowa"
+8. Kliknięcie przycisku "Edytuj" przy sieci drogowej
 Rezultat oczekiwany:\
-Czy na mapie z drogą widoczny jest nowy węzeł?
-
+Na mapie sieci drogowej widoczny jest nowy węzeł na ustawionej pozycji.
 
 ## Przypadek użycia "Zarejestruj pojazd w systemie":
 ### 1. Rejestracja prawdziwego pojazdu w systemie  
