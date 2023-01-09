@@ -4,35 +4,35 @@
 ### 1. Wyświetlenie istniejącej sieci drogowej
 1. Użytkownik klika przycisk "Sieć drogowa"
 2. Użytkownik klika przycisk "Edytuj" przy jednej z dróg\
-Rezultat oczekiwany:\
-Użytkownik widzi mapę z wybraną drogą.
+   Rezultat oczekiwany:\
+   Użytkownik widzi mapę z wybraną drogą.
 
 ## Przypadek użycia "Dodaj drogę"
 ### 1. Poprawne dodanie drogi
 1. Użytkownik klika przycisk "Dodaj sieć drogową"
 2. Użytkownik wypełnia formularz dodania sieci drogowej.
 3. Użytkownik klika zapisz.\
-Rezultat oczekiwany:\
-System zapisuje nową sieć drogową i zostaje wyświetlony komunikat z treścią "Sieć drogowa została zapisana"
+   Rezultat oczekiwany:\
+   System zapisuje nową sieć drogową i zostaje wyświetlony komunikat z treścią "Sieć drogowa została zapisana"
 
 ### 2. Dodanie drogi - niespełnienie walidacji
 1. Użytkownik klika przycisk "Dodaj sieć drogową"
 2. Użytkownik wypełnia formularz dodania sieci drogowej, w której łamie co najmniej jeden warunek walidacji (np. brak co najmniej 2 węzłów)
 3. Użytkownik klika zapisz.\
-Rezultat oczekiwany:\
-System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły walidacji oraz wyświetla komunikat "Błędnie wypełniony formularz".
+   Rezultat oczekiwany:\
+   System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły walidacji oraz wyświetla komunikat "Błędnie wypełniony formularz".
 
 ## Przypadek użycia "Edytuj drogę":
-### 1. Edycja informacji drogi  
+### 1. Edycja informacji drogi
 1. Wejście w zakładkę "Sieć drogowa"
 2. Kliknięcie przycisku "Edytuj" przy sieci drogowej
-3. Zmienienie kodu, nazwy i typu drogi
+3. Zmienienie kodu, nazwy i typu sieci drogowej
 4. Kliknięcie przycisku "Zapisz"
 5. Powrót do menu głównego
 6. Wejście w zakładkę "Sieć drogowa"\
-**Rezultat oczekiwany:** Na liście dróg kod, nazwa oraz typ zmienionej drogi są zaktualizowane.
+   **Rezultat oczekiwany:** Na liście dróg kod, nazwa oraz typ zmienionej drogi są zaktualizowane.
 
-### 2. Dodanie węzła do drogi  
+### 2. Dodanie węzła do drogi
 1. Wejście w zakładkę "Sieć drogowa"
 2. Kliknięcie przycisku "Edytuj" przy sieci drogowej
 3. Kliknięcie przycisku "Dodaj skrzyżowanie"
@@ -41,14 +41,14 @@ System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły
 6. Powrót do menu głównego
 7. Wejście w zakładkę "Sieć drogowa"
 8. Kliknięcie przycisku "Edytuj" przy sieci drogowej\
-**Rezultat oczekiwany:** Na mapie sieci drogowej widoczny jest nowy węzeł na ustawionej pozycji.
+   **Rezultat oczekiwany:** Na mapie sieci drogowej widoczny jest nowy węzeł na ustawionej pozycji.
 
 ## Przypadek użycia "Zarejestruj pojazd w systemie":
-### 1. Rejestracja prawdziwego pojazdu w systemie  
+### 1. Rejestracja prawdziwego pojazdu w systemie
 1. Wejście w zakładkę "Rejestr pojazdów"
 2. Podanie informacji prawdziwego pojazdu
 3. Kliknięcie przycisku "Zarejestruj pojazd"\
-**Rezultat oczekiwany:** System wyświetla komunikat o poprawnej rejestracji pojazdu.
+   **Rezultat oczekiwany:** System wyświetla komunikat o poprawnej rejestracji pojazdu.
 
 #### Dane testowe:
 ```json
@@ -67,8 +67,8 @@ System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły
 
 ### Poprawne wyświetlenie listy taryfikatorów (pustej)
 1. Administrator bazy danych klika przycisk "Taryfikator"\
-Rezultat oczekiwany:\
-System wyświetla pustą listę taryfikatorów.
+   Rezultat oczekiwany:\
+   System wyświetla pustą listę taryfikatorów.
 
 #### Dane testowe:
 ```json
@@ -83,8 +83,8 @@ System wyświetla pustą listę taryfikatorów.
 3. Administrator bazy danych wprowadza dane taryfikatora oraz taryfy należące do taryfikatora.
 4. System weryfikuje dane taryfikatora i taryfy.
 5. System zapisuje dane taryfikatora.
-Rezultat oczekiwany:
-System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
+   Rezultat oczekiwany:
+   System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
 
 #### Dane testowe:
 ```json
@@ -101,8 +101,8 @@ System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
 3. Administrator bazy danych wprowadza niepoprawne dane taryfikatora oraz taryfy należące do taryfikatora.
 4. System weryfikuje dane taryfikatora.
 5. System wyświetla komunikat o błędzie.
-Rezultat oczekiwany:
-System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o błędzie.
+   Rezultat oczekiwany:
+   System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o błędzie.
 
 #### Dane testowe:
 ```json
@@ -115,8 +115,8 @@ System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o
 
 ### Poprawne wyświetlenie listy taryfikatorów
 1. Administrator bazy danych klika przycisk "Taryfikator"\
-Rezultat oczekiwany:\
-System wyświetla listę taryfikatorów z taryfami
+   Rezultat oczekiwany:\
+   System wyświetla listę taryfikatorów z taryfami
 
 #### Dane testowe:
 ```json
@@ -128,24 +128,37 @@ System wyświetla listę taryfikatorów z taryfami
 ```
 
 ## Przypadek użycia "Wyświetl listę opłat" i "Zarejestruj przejazd pojazdu":
-1. Użytkownik wchodzi w zakładkę "Opłaty"
-2. System wyświetla okno listy opłat
-3. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "CD2189IO" przez pierwsze skrzyżowanie odcinka drogi A
-4. System zapisuje informacje o przejeździe
-5. Czujnik wysyła żądanie zarejestrowania przejazdu pojazdu o rejestracji "CD2189IO" przez drugie skrzyżowanie odcinka drogi A
-6. System zapisuje informacje o przejeździe
-7. System dodaje płatność dla danego przejazdu
-8. Użytkownik wchodzi w zakładkę "Opłaty"
-9. System wyświetla okno listy opłat\
-**Rezultat oczekiwany:** Opłata dla przejazdu przez odcinek drogi A na początku nie była, a na końcu była widoczna na liście opłat
+1. Wejście w zakładkę "Sieć drogowa"
+2. Kliknięcie przycisku "Dodaj sieć drogową"
+3. Podanie nazwy, kodu oraz typu sieci drogowej
+4. Dodanie dwóch węzłów sieci drogowej na mapie oddalonych od siebie o dowolny dystans większy od 0
+5. Kliknięcie przycisku "Zapisz"
+6. Wejście w zakładkę "Opłaty"
+7. Powrót do menu głównego
+8. Wysłanie przez czujnik żądania zarejestrowania pierwszego przejazdu pojazdu
+9. Wysłanie przez czujnik żądania zarejestrowania drugiego przejazdu pojazdu
+10. Wejście w zakładkę "Opłaty"\
+    **Rezultat oczekiwany:** Opłata dla przejazdu przez dany odcinek drogi na początku nie była, a finalnie była widoczna na liście opłat
 
 #### Dane testowe:
-Utworzenie drogi:
+Utworzenie sieci drogowej:
 ```json
+{
+  "code": "A1",
+  "name": "Autostrada gdańska",
+  "type": "HIGHWAY",
+  "segments": [...]
+}
 ```
 
-Żądanie HTTP rejestrujące przejazd:
-```json
+Żądanie HTTP z czujnika o zarejestrowanie pierwszego przejazdu pojazdu:
+```
+
+```
+
+Żądanie HTTP z czujnika o zarejestrowanie drugiego przejazdu pojazdu:
+```
+
 ```
 
 
@@ -160,8 +173,8 @@ Utworzenie drogi:
 3. Administrator bazy danych wprowadza nowe dane taryfikatora oraz taryfy należące do taryfikatora (dane testowe 2).
 4. System weryfikuje dane taryfikatora i taryfy.
 5. System zapisuje dane taryfikatora.
-Rezultat oczekiwany:
-System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
+   Rezultat oczekiwany:
+   System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
 
 #### Dane testowe:
 
@@ -191,8 +204,8 @@ System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
 3. Administrator bazy danych wprowadza nowe dane taryfikatora oraz taryfy należące do taryfikatora, usuwając nazwę tarfyikatora (dane testowe 2).
 4. System weryfikuje dane taryfikatora i taryfy.
 5. System zapisuje dane taryfikatora.
-Rezultat oczekiwany:
-System wyświetla komunikat o błędzie.
+   Rezultat oczekiwany:
+   System wyświetla komunikat o błędzie.
 
 #### Dane testowe:
 
@@ -231,7 +244,7 @@ System wyświetla komunikat o błędzie.
 Rezultat oczekiwany:
 System wyświetla listę opłat (dane testowe 2.), pomniejszoną o zapłaconą opłatę.
 
-Dane testowe: 
+Dane testowe:
 
 ##### 1.
 ```json
@@ -268,7 +281,7 @@ Dane testowe:
 Rezultat oczekiwany:
 System wyświetla widok Szczegółów Zaległej Opłaty, tak aby użytkownik mógł ponownie spróbować dokonać płatności.
 
-Dane testowe: 
+Dane testowe:
 
 ##### 1.
 ```json
@@ -288,7 +301,7 @@ Dane testowe:
 5. Przejście przez proces płatności.
 6. Kliknięcie w Przycisk menu głównego.
 7. Kliknięcie w zakładkę "Abonamenty".
-Rezultat oczekiwany: W zakładce "Abonamenty" na liście abonamentów pojawił się po 7. kroku jeden abonament zgodny z wybranym typem abonamentu w porównaniu do stanu listy z 1. kroku.
+   Rezultat oczekiwany: W zakładce "Abonamenty" na liście abonamentów pojawił się po 7. kroku jeden abonament zgodny z wybranym typem abonamentu w porównaniu do stanu listy z 1. kroku.
 
 ### Niepomyślne wykupienie abonamentu (brak opłacenia)## Pomyślne wykupienie abonamentu
 1. Kliknięcie w zakładkę "Abonamenty".
@@ -297,13 +310,13 @@ Rezultat oczekiwany: W zakładce "Abonamenty" na liście abonamentów pojawił s
 4. Kliknięcie przycisku "Zatwierdź i zapłać".
 5. Powrót do strony głównej bez przejścia przez proces płatności.
 6. Kliknięcie w zakładkę "Abonamenty".
-Rezultat oczekiwany: W zakładce "Abonamenty" na liście abonamentów po 6. kroku nie pojawił się żaden abonament w porównaniu do stanu listy z 1. kroku.
+   Rezultat oczekiwany: W zakładce "Abonamenty" na liście abonamentów po 6. kroku nie pojawił się żaden abonament w porównaniu do stanu listy z 1. kroku.
 
 ### Niepomyślne wykupienie abonamentu (brak wybranego typu abonamentu)
 1. Kliknięcie w zakładkę "Abonamenty".
 2. Kliknięcie przycisku "Wykup abonament".
 3. Kliknięcie przycisku "Zatwierdź i zapłać".
-Rezultat oczekiwany: System nie pozwolił przejść do płatności i wyświetlił komunikat z prośbą o uzupełnienie danych.
+   Rezultat oczekiwany: System nie pozwolił przejść do płatności i wyświetlił komunikat z prośbą o uzupełnienie danych.
 
 
 
