@@ -45,11 +45,19 @@ System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły
 
 ## Przypadek użycia "Zarejestruj pojazd w systemie":
 ### 1. Rejestracja prawdziwego pojazdu w systemie  
-Wejście w zakładkę "Rejestr pojazdów" ->  
-Podanie informacji prawdziwego pojazdu ->  
-Kliknięcie przycisku "Zarejestruj pojazd" ->  
-**TEST:** Czy pojawiła się informacja, że zapis się udał?
+1. Wejście w zakładkę "Rejestr pojazdów"
+2. Podanie informacji prawdziwego pojazdu
+3. Kliknięcie przycisku "Zarejestruj pojazd"\
+**Rezultat oczekiwany:** ???
 
+#### Dane testowe:
+```json
+{
+    "secondOwner": "Jan Kowalski",
+    "registrationNumber": "CD2189IO",
+    "technicalID": 8964775674480020
+}
+```
 
 
 
