@@ -48,7 +48,7 @@ System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły
 1. Wejście w zakładkę "Rejestr pojazdów"
 2. Podanie informacji prawdziwego pojazdu
 3. Kliknięcie przycisku "Zarejestruj pojazd"\
-**Rezultat oczekiwany:** ???
+**Rezultat oczekiwany:** System wyświetla komunikat o poprawnej rejestracji pojazdu.
 
 #### Dane testowe:
 ```json
