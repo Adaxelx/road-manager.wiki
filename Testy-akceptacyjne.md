@@ -53,9 +53,9 @@
 #### Dane testowe:
 ```json
 {
-    "secondOwner": "Jan Kowalski",
-    "registrationNumber": "CD2189IO",
-    "technicalID": 8964775674480020
+  "secondOwner": "Jan Kowalski",
+  "registrationNumber": "CD2189IO",
+  "technicalID": 8527721373530106
 }
 ```
 
@@ -127,18 +127,24 @@
 }]
 ```
 
-## Przypadek użycia "Wyświetl listę opłat" i "Zarejestruj przejazd pojazdu":
+## Przypadki użycia "Wyświetl listę opłat" i "Zarejestruj przejazd pojazdu":
 1. Wejście w zakładkę "Sieć drogowa"
 2. Kliknięcie przycisku "Dodaj sieć drogową"
-3. Podanie nazwy, kodu oraz typu sieci drogowej
+3. Podanie nazwy, kodu oraz typu sieci drogowej (patrz Dane testowe)
 4. Dodanie dwóch węzłów sieci drogowej na mapie oddalonych od siebie o dowolny dystans większy od 0
 5. Kliknięcie przycisku "Zapisz"
-6. Wejście w zakładkę "Opłaty"
-7. Powrót do menu głównego
-8. Wysłanie przez czujnik żądania zarejestrowania pierwszego przejazdu pojazdu
-9. Wysłanie przez czujnik żądania zarejestrowania drugiego przejazdu pojazdu
-10. Wejście w zakładkę "Opłaty"\
-    **Rezultat oczekiwany:** Opłata dla przejazdu przez dany odcinek drogi na początku nie była, a finalnie była widoczna na liście opłat
+6. Wejście w zakładkę "Taryfikatory"
+7. Kliknięcie przycisku "Edytuj taryfikator"
+8. Podanie danych taryfikatora (patrz Dane testowe)
+9. Kliknięcie przycisku "Zapisz"
+10. Wejście w zakładkę "Opłaty"
+11. Wejście w zakładkę "Rejestr pojazdów"
+12. Wypełnienie danych pojazdu
+13. Kliknięcie przycisku "Zarejestruj pojazd"
+14. Wysłanie przez czujnik żądania zarejestrowania pierwszego przejazdu pojazdu
+15. Wysłanie przez czujnik żądania zarejestrowania drugiego przejazdu pojazdu
+16. Wejście w zakładkę "Opłaty"\
+    **Rezultat oczekiwany:** Opłata dla przejazdu przez dany odcinek drogi w kroku 10. nie była, a finalnie była widoczna na liście opłat
 
 #### Dane testowe:
 Utworzenie sieci drogowej:
@@ -151,14 +157,55 @@ Utworzenie sieci drogowej:
 }
 ```
 
-Żądanie HTTP z czujnika o zarejestrowanie pierwszego przejazdu pojazdu:
+Utworzenie taryfikatora:
+```json
+{
+  "name": "Taryfikator autostradowy",
+  "vehicleTolls": [
+    {
+      "pricePerKilometer": 1,
+      "vehicleType": "CAR"
+    },
+    {
+      "pricePerKilometer": 2,
+      "vehicleType": "TRUCK"
+    }
+  ],
+  "roadSegments": []
+}
 ```
 
+Zarejestrowanie pojazdu:
+```json
+{
+  "secondOwner": "Jan Kowalski",
+  "registrationNumber": "CD2189IO",
+  "technicalID": 8527721373530106
+}
+```
+
+Żądanie HTTP z czujnika o zarejestrowanie pierwszego przejazdu pojazdu:
+```
+POST http://localhost:8080/registerPassage
+Body:
+{
+    "date": "2018-01-02",
+    "latitude": 10,
+    "longitude": 10,
+    "registrationNumber": "CD2189IO"
+}
 ```
 
 Żądanie HTTP z czujnika o zarejestrowanie drugiego przejazdu pojazdu:
 ```
-
+POST http://localhost:8080/registerPassage
+Body:
+{
+    "date": "2018-01-02",
+    "latitude": 50,
+    "longitude": 40,
+    "registrationNumber": "CD2189IO"
+}
 ```
 
 
@@ -253,11 +300,11 @@ Dane testowe:
   "paid": false,
   "price": 100
 },
-{
-  "id": 2,
-  "paid": false,
-  "price": 200
-}]
+  {
+    "id": 2,
+    "paid": false,
+    "price": 200
+  }]
 ```
 
 ##### 2.
@@ -317,7 +364,4 @@ Dane testowe:
 2. Kliknięcie przycisku "Wykup abonament".
 3. Kliknięcie przycisku "Zatwierdź i zapłać".
    Rezultat oczekiwany: System nie pozwolił przejść do płatności i wyświetlił komunikat z prośbą o uzupełnienie danych.
-
-
-
 
