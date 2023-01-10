@@ -1,47 +1,136 @@
 # Iteracja #1
 
-## Przypadek użycia "Wyświetl sieć drogową"
-### 1. Wyświetlenie istniejącej sieci drogowej
-1. Użytkownik klika przycisk "Sieć drogowa"
-2. Użytkownik klika przycisk "Edytuj" przy jednej z dróg\
-   Rezultat oczekiwany:\
-   Użytkownik widzi mapę z wybraną drogą.
-
 ## Przypadek użycia "Dodaj drogę"
 ### 1. Poprawne dodanie drogi
-1. Użytkownik klika przycisk "Dodaj sieć drogową"
-2. Użytkownik wypełnia formularz dodania sieci drogowej.
-3. Użytkownik klika zapisz.\
+1. Użytkownik klika przycisk "Sieć drogowa"
+2. Użytkownik klika przycisk "Dodaj sieć drogową"
+3. Użytkownik wypełnia formularz dodania sieci drogowej (dane testowe 1).
+4. Użytkownik klika zapisz.\
    Rezultat oczekiwany:\
    System zapisuje nową sieć drogową i zostaje wyświetlony komunikat z treścią "Sieć drogowa została zapisana"
 
+#### Dane testowe 1:
+```json
+{
+  "code": "21-123",
+  "name": "A2",
+  "segments": [{
+     "start": {"latitude": 51.234, "longitude": 19.0132, "name": ""},
+     "end": {"latitude": 52.234, "longitude": 19.4132, "name": ""}
+   }
+  ],
+  "type":"HIGHWAY"
+}
+```
+
 ### 2. Dodanie drogi - niespełnienie walidacji
-1. Użytkownik klika przycisk "Dodaj sieć drogową"
-2. Użytkownik wypełnia formularz dodania sieci drogowej, w której łamie co najmniej jeden warunek walidacji (np. brak co najmniej 2 węzłów)
-3. Użytkownik klika zapisz.\
+1. Użytkownik klika przycisk "Sieć drogowa"
+2. Użytkownik klika przycisk "Dodaj sieć drogową"
+3. Użytkownik wypełnia formularz dodania sieci drogowej (dane testowe 2).
+4. Użytkownik klika zapisz.\
    Rezultat oczekiwany:\
    System wyświetla komunikat lub komunikaty dotyczące pól, które nie przeszły walidacji oraz wyświetla komunikat "Błędnie wypełniony formularz".
+
+#### Dane testowe 2:
+```json
+{
+  "code": "21-123",
+  "name": "A2",
+  "segments": [{
+     "start": {"latitude": 51.234, "longitude": 19.0132, "name": ""},
+    }
+  ],
+  "type":"HIGHWAY"
+}
+```
+
+## Przypadek użycia "Wyświetl sieć drogową"
+### 1. Wyświetlenie istniejącej sieci drogowej
+1. Użytkownik klika przycisk "Sieć drogowa"
+2. Użytkownik klika przycisk edycji drogi którą chce zobaczyć.
+   Rezultat oczekiwany:\
+   Użytkownik widzi mapę z wybraną drogą.
 
 ## Przypadek użycia "Edytuj drogę":
 ### 1. Edycja informacji drogi
 1. Wejście w zakładkę "Sieć drogowa"
-2. Kliknięcie przycisku "Edytuj" przy sieci drogowej
+2. Kliknięcie przycisku "Edytuj" przy sieci drogowej (dane testowe 1)
 3. Zmienienie kodu, nazwy i typu sieci drogowej
 4. Kliknięcie przycisku "Zapisz"
 5. Powrót do menu głównego
 6. Wejście w zakładkę "Sieć drogowa"\
-   **Rezultat oczekiwany:** Na liście dróg kod, nazwa oraz typ zmienionej drogi są zaktualizowane.
+   **Rezultat oczekiwany:** Na liście dróg kod, nazwa oraz typ zmienionej drogi są zaktualizowane. (dane testowe 2)
+
+#### Dane testowe 1:
+```json
+{
+  "code": "21-123",
+  "name": "A2",
+  "segments": [{
+     "start": {"latitude": 51.234, "longitude": 19.0132, "name": ""},
+     "end": {"latitude": 52.234, "longitude": 19.4132, "name": ""}
+   }
+  ],
+  "type":"HIGHWAY"
+}
+```
+
+#### Dane testowe 2:
+```json
+{
+  "code": "21-456",
+  "name": "A3",
+  "segments": [{
+     "start": {"latitude": 51.234, "longitude": 19.0132, "name": ""},
+     "end": {"latitude": 52.234, "longitude": 19.4132, "name": ""}
+   }
+  ],
+  "type":"HIGHWAY"
+}
+```
 
 ### 2. Dodanie węzła do drogi
 1. Wejście w zakładkę "Sieć drogowa"
-2. Kliknięcie przycisku "Edytuj" przy sieci drogowej
+2. Kliknięcie przycisku "Edytuj" przy sieci drogowej (dane testowe 3)
 3. Kliknięcie przycisku "Dodaj skrzyżowanie"
 4. Przeciągnięcie punktu na mapie
 5. Kliknięcie przycisku "Zapisz"
 6. Powrót do menu głównego
 7. Wejście w zakładkę "Sieć drogowa"
 8. Kliknięcie przycisku "Edytuj" przy sieci drogowej\
-   **Rezultat oczekiwany:** Na mapie sieci drogowej widoczny jest nowy węzeł na ustawionej pozycji.
+   **Rezultat oczekiwany:** Na mapie sieci drogowej widoczny jest nowy węzeł na ustawionej pozycji. (dane testowe 4)
+
+#### Dane testowe 3:
+```json
+{
+  "code": "21-456",
+  "name": "A3",
+  "segments": [{
+     "start": {"latitude": 51.234, "longitude": 19.0132, "name": ""},
+     "end": {"latitude": 52.234, "longitude": 19.4132, "name": ""}
+    }
+  ],
+  "type":"HIGHWAY"
+}
+```
+
+#### Dane testowe 4:
+```json
+{
+  "code": "21-456",
+  "name": "A3",
+  "segments": [{
+     "start": {"latitude": 51.234, "longitude": 19.0132, "name": ""},
+     "end": {"latitude": 52.234, "longitude": 19.4132, "name": ""}
+    },
+    {
+     "start": {"latitude": 52.234, "longitude": 19.4132, "name": ""},
+     "end": {"latitude": 54.234, "longitude": 20.4132, "name": ""}
+    }
+  ],
+  "type":"HIGHWAY"
+}
+```
 
 ## Przypadek użycia "Zarejestruj pojazd w systemie":
 ### 1. Rejestracja prawdziwego pojazdu w systemie
