@@ -47,7 +47,7 @@
 ## Przypadek użycia "Wyświetl sieć drogową"
 ### 1. Wyświetlenie istniejącej sieci drogowej
 1. Użytkownik klika przycisk "Sieć drogowa"
-2. Użytkownik klika przycisk edycji drogi którą chce zobaczyć.
+2. Użytkownik klika przycisk edycji drogi którą chce zobaczyć.\
    Rezultat oczekiwany:\
    Użytkownik widzi mapę z wybraną drogą.
 
@@ -155,7 +155,7 @@
 ## Przypadek użycia "Zobacz listę taryfikatorów":
 
 ### Poprawne wyświetlenie listy taryfikatorów (pustej)
-1. Administrator bazy danych klika przycisk "Taryfikator"\
+1. Administrator bazy danych klika przycisk "Taryfikatory"\
    Rezultat oczekiwany:\
    System wyświetla pustą listę taryfikatorów.
 
@@ -167,31 +167,32 @@
 ## Przypadek użycia "Stwórz taryfikator":
 
 ### Prawidłowe dodanie taryfikatora
-1. Invoke "Zobacz listę taryfikatorów"
-2. Administrator bazy danych klika "Dodaj"
+1. Wywołaj przypadek użycia "Zobacz listę taryfikatorów"
+2. Administrator bazy danych klika "Dodaj taryfikator"
 3. Administrator bazy danych wprowadza dane taryfikatora oraz taryfy należące do taryfikatora.
-4. System weryfikuje dane taryfikatora i taryfy.
-5. System zapisuje dane taryfikatora.
+4. Administrator bazy danych klika "Zapisz".
+5. System weryfikuje dane taryfikatora i taryfy.
+6. System zapisuje dane taryfikatora.
    Rezultat oczekiwany:
-   System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
+   System wyświetla listę taryfikatorów wraz z nowymi danymi taryfikatora.
 
 #### Dane testowe:
 ```json
 {
   "name": "Taryfikator1",
-  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
-  "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
+  "vehicleTolls": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "roadSegments":[5,6] // Przykładowe id - mogą się różnić w prawdziwych danych
 }
 ```
 
 ### Nieprawidłowe dodanie taryfikatora - błąd walidacji
-1. Invoke "Zobacz listę taryfikatorów"
-2. Administrator bazy danych klika "Dodaj"
+1. Wywołaj przypadek użycia "Zobacz listę taryfikatorów"
+2. Administrator bazy danych klika "Dodaj taryfikator"
 3. Administrator bazy danych wprowadza niepoprawne dane taryfikatora oraz taryfy należące do taryfikatora.
-4. System weryfikuje dane taryfikatora.
-5. System wyświetla komunikat o błędzie.
+4. Administrator bazy danych klika "Zapisz".
+5. System weryfikuje dane taryfikatora.
    Rezultat oczekiwany:
-   System wyświetla listę taryfikatorów bez nowego taryfikatora oraz komunikat o błędzie.
+   System wyświetla komunikat o błędzie.
 
 #### Dane testowe:
 ```json
@@ -203,7 +204,7 @@
 ## Przypadek użycia "Zobacz listę taryfikatorów": (cd. po dodaniu)
 
 ### Poprawne wyświetlenie listy taryfikatorów
-1. Administrator bazy danych klika przycisk "Taryfikator"\
+1. Administrator bazy danych klika przycisk "Taryfikatory"\
    Rezultat oczekiwany:\
    System wyświetla listę taryfikatorów z taryfami
 
@@ -211,8 +212,8 @@
 ```json
 [{
   "name": "Taryfikator1",
-  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
-  "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
+  "vehicleTolls": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "roadSegments":[5,6] // Przykładowe id - mogą się różnić w prawdziwych danych
 }]
 ```
 
@@ -304,11 +305,12 @@ Body:
 ## Przypadek użycia "Edytuj taryfikator":
 
 ### Prawidłowa edycja tarfyikatora
-1. Invoke "Stwórz taryfikator" (dane testowe 1)
+1. Wywołaj przypadek użycia "Stwórz taryfikator" (dane testowe 1)
 2. Administrator bazy danych klika "Edytuj"
 3. Administrator bazy danych wprowadza nowe dane taryfikatora oraz taryfy należące do taryfikatora (dane testowe 2).
-4. System weryfikuje dane taryfikatora i taryfy.
-5. System zapisuje dane taryfikatora.
+4. Administrator bazy danych klika "Zapisz".
+5. System weryfikuje dane taryfikatora i taryfy.
+6. System zapisuje dane taryfikatora.
    Rezultat oczekiwany:
    System wyświetla na listę taryfikatorów wraz z nowymi danymi taryfikatora.
 
@@ -319,7 +321,7 @@ Body:
 ```json
 {
   "name": "Taryfikator1",
-  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "vehicleTolls": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
   "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
 }
 ```
@@ -329,17 +331,17 @@ Body:
 ```json
 {
   "name": "Taryfikator2",
-  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "vehicleTolls": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
   "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
 }
 ```
 
 ### Nieprawidłowa edycja tarfyikatora - brak nazwy
-1. Invoke "Stwórz taryfikator" (dane testowe 1)
-2. Administrator bazy danych klika "Edytuj"
+1. Wywołaj przypadek użycia "Stwórz taryfikator" (dane testowe 1)
+2. Administrator bazy danych klika "Edytuj taryfikator"
 3. Administrator bazy danych wprowadza nowe dane taryfikatora oraz taryfy należące do taryfikatora, usuwając nazwę tarfyikatora (dane testowe 2).
-4. System weryfikuje dane taryfikatora i taryfy.
-5. System zapisuje dane taryfikatora.
+4. Administrator bazy danych klika "Zapisz".
+5. System weryfikuje dane taryfikatora i taryfy.
    Rezultat oczekiwany:
    System wyświetla komunikat o błędzie.
 
@@ -350,7 +352,7 @@ Body:
 ```json
 {
   "name": "Taryfikator2",
-  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "vehicleTolls": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
   "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
 }
 ```
@@ -360,7 +362,7 @@ Body:
 ```json
 {
   "name": "",
-  "vehicleTollDTOS": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
+  "vehicleTolls": [{"pricePerKilometer": 12.3,"vehicleType": "TRUCK"},{"pricePerKilometer": 3.3,"vehicleType": "CAR"}],
   "roadSegments":[1,2,3] // Przykładowe id - mogą się różnić w prawdziwych danych
 }
 ```
@@ -368,7 +370,7 @@ Body:
 ## Przypadek użycia - Dokonaj opłaty
 
 ### Poprawna płatność
-1. Invoke "Wyświetl listę opłat" (dane testowe 1.)
+1. Wywołaj przypadek użycia "Wyświetl listę opłat" (dane testowe 1.)
 2. Użytkownik klika opłatę, którą chce opłacić (np. id = 1)
 3. System wyświetla widok Szczegółów Zaległej Opłaty
 4. Użytkownik klika przycisk opłać.
