@@ -144,7 +144,7 @@
 {
   "secondOwner": "Jan Kowalski",
   "registrationNumber": "CD2189IO",
-  "technicalID": 8527721373530106
+  "technicalID": 8964775674480020
 }
 ```
 
