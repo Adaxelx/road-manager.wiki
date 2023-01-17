@@ -261,7 +261,7 @@ Utworzenie taryfikatora:
       "vehicleType": "TRUCK"
     }
   ],
-  "roadSegments": []
+  "roadSegments": [1]
 }
 ```
 
