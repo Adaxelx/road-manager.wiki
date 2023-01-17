@@ -268,7 +268,7 @@ Utworzenie taryfikatora:
 Zarejestrowanie pojazdu:
 ```json
 {
-  "secondOwner": "Jan Kowalski",
+  "secondOwner": "",
   "registrationNumber": "CD2189IO",
   "technicalID": 8527721373530106
 }
