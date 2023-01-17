@@ -224,7 +224,7 @@
 4. Dodanie dwóch węzłów sieci drogowej na mapie oddalonych od siebie o dowolny dystans większy od 0
 5. Kliknięcie przycisku "Zapisz"
 6. Wejście w zakładkę "Taryfikatory"
-7. Kliknięcie przycisku "Edytuj taryfikator"
+7. Kliknięcie przycisku "Dodaj taryfikator"
 8. Podanie danych taryfikatora (patrz Dane testowe)
 9. Kliknięcie przycisku "Zapisz"
 10. Wejście w zakładkę "Opłaty"
